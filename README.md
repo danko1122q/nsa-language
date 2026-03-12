@@ -20,11 +20,11 @@ nsa run hello.nbin
 ```
 
 ### License
-- **This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
-- **You must retain the original copyright notice.
+- This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
+- You must retain the original copyright notice.
 
-- **Any modifications or derivative works must also be open-sourced under the same license.
+- Any modifications or derivative works must also be open-sourced under the same license.
 
-- **Private or closed-source redistribution is not allowed.
+- Private or closed-source redistribution is not allowed.
 
-Copyright (c) 2026 Dava (Danko).
+Copyright (c) 2026 (Danko).
